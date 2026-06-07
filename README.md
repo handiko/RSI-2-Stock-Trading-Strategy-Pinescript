@@ -64,4 +64,4 @@ Code: [here](https://github.com/handiko/RSI-2-Stock-Trading-Strategy-Pinescript/
 
 ---
 
-Back to [Index](https://github.com/handiko/handiko/blob/master/README.md)
+Back to [Index](https://github.com/handiko/handiko/blob/master/Index.md)
